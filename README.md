@@ -116,7 +116,7 @@ Or simply [simulate it on Wokwi](https://wokwi.com/projects/463090008251548673) 
 
 ## 🎓 Academic Context
 
-Developed as part of the **Web Development** module at **École Polytechnique de Sousse**, 2nd year preparatory cycle (ICT) — academic year **2025–2026**.
+Developed as part of the **Embedded Systems & IoT** module at **École Polytechnique de Sousse**, 2nd year preparatory cycle (ICT) — academic year **2025–2026**.
 
 ---
 
